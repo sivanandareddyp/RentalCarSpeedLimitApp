@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "518846547772",
+    "project_id": "rentalcarspeedlimitapp",
+    "storage_bucket": "rentalcarspeedlimitapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:518846547772:android:0072371faa6361975a4039",
+        "android_client_info": {
+          "package_name": "com.example.rentalcarspeedlimitapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiypOsZJfsKoQxfNqJyfx-04T--FIvz1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

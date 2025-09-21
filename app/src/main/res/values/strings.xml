@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">RentalCarSpeedLimitApp</string>
+    <string name="aws_speed_alert">AWS Speed Alert</string>
+    <string name="aws_speed_alert_channel">aws_speed_alert_channel</string>
+    <string name="aws_speed_alerts">AWS Speed Alerts</string>
+    <string name="speed_alert_channel">speed_alert_channel</string>
+    <string name="firebase_speed_alert">Firebase Speed Alert</string>
+    <string name="firebase_speed_alerts">Firebase Speed Alerts</string>
+</resources>
